@@ -9130,7 +9130,7 @@
     },
     "notes": [
      "Published BC .269.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    },
@@ -9236,7 +9236,7 @@
     "notes": [
      "Factory publishes only a 200 yd-zero table; the 100 yd-zero view is calculated.",
      "24in test barrel.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    },
@@ -9342,7 +9342,7 @@
     "notes": [
      "Factory publishes only a 200 yd-zero table; the 100 yd-zero view is calculated.",
      "24in test barrel.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    },
@@ -9443,7 +9443,7 @@
     },
     "notes": [
      "Published BC .310.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    },
@@ -9549,7 +9549,7 @@
     "notes": [
      "Factory publishes only a 200 yd-zero table; the 100 yd-zero view is calculated.",
      "24in test barrel.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    },
@@ -9651,7 +9651,7 @@
     "notes": [
      "Published BC .310.",
      "Loaded for 16in-class MSR barrels (2750 fps), so it is slower than the other .223 loads by design.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    },
@@ -9752,7 +9752,7 @@
     },
     "notes": [
      "Published BC .305.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    },
@@ -9858,7 +9858,7 @@
     "notes": [
      "Factory publishes only a 200 yd-zero table; the 100 yd-zero view is calculated.",
      "24in test barrel.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    },
@@ -9959,7 +9959,7 @@
     },
     "notes": [
      "Published BC .301 G1.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    },
@@ -10065,7 +10065,7 @@
     "notes": [
      "Factory publishes only a 200 yd-zero table; the 100 yd-zero view is calculated.",
      "24in test barrel.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    },
@@ -10166,7 +10166,7 @@
     },
     "notes": [
      "Published BC .372 G1.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    }
@@ -10215,7 +10215,7 @@
    },
    "note": "Average of the loads shown for this cartridge. Trajectory is always an average of 100 yd-zero values, so it sits in the calculated layer."
   },
-  "deerHuntingNote": "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+  "deerHuntingNote": "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
  },
  "5.56x45mm NATO": {
   "category": "Shouldered",
@@ -10317,7 +10317,7 @@
     },
     "notes": [
      "Published BC .246.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    },
@@ -10424,7 +10424,7 @@
      "Factory publishes only a 200 yd-zero table; the 100 yd-zero view is calculated.",
      "20in test barrel.",
      "Hornady publishes the identical table for its .223 Frontier 55gr FMJ-BT. Only the stated test barrel differs (20in here, 24in on the .223 page).",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    },
@@ -10501,7 +10501,7 @@
     },
     "notes": [
      "20in test barrel.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    },
@@ -10608,7 +10608,7 @@
      "Factory publishes only a 200 yd-zero table; the 100 yd-zero view is calculated.",
      "20in test barrel.",
      "Hornady lists -2.4in at the muzzle for this load (2.4in sight height), so the conversion uses that sight height.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    },
@@ -10715,7 +10715,7 @@
      "Factory publishes only a 200 yd-zero table; the 100 yd-zero view is calculated.",
      "20in test barrel.",
      "Hornady Frontier 5.56 62gr FMJ publishes the identical table (same bullet, different product line).",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    },
@@ -10810,7 +10810,7 @@
     },
     "notes": [
      "Sight height of 1.5 in is assumed; the Winchester page does not state it.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    },
@@ -10916,7 +10916,7 @@
     },
     "notes": [
      "Sight height of 1.5 in is assumed; the Winchester page does not state it.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    }
@@ -10965,7 +10965,7 @@
    },
    "note": "Average of the loads shown for this cartridge. Trajectory is always an average of 100 yd-zero values, so it sits in the calculated layer."
   },
-  "deerHuntingNote": "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+  "deerHuntingNote": "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
  },
  ".300 AAC Blackout": {
   "category": "Shouldered",
@@ -11936,7 +11936,7 @@
     "notes": [
      "Factory tables end at 100 yd. Nothing is shown past that.",
      "Published BC .130.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    },
@@ -11978,7 +11978,7 @@
     "notes": [
      "Factory tables end at 100 yd. Nothing is shown past that.",
      "Published BC .118.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    },
@@ -12020,7 +12020,7 @@
     "notes": [
      "Factory tables end at 100 yd. Nothing is shown past that.",
      "Published BC .125.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    },
@@ -12063,7 +12063,7 @@
      "Factory tables end at 100 yd. Nothing is shown past that.",
      "Published BC .084.",
      "Hyper-velocity load; sheds speed quickly.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    },
@@ -12112,7 +12112,7 @@
     "notes": [
      "Factory tables end at 150 yd. Nothing is shown past that.",
      "Federal's 'Long Range' trajectory table is the 100yd-zero table (its 'Average Range' table is a 50yd zero).",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    },
@@ -12162,7 +12162,7 @@
      "Factory tables end at 150 yd. Nothing is shown past that.",
      "Published BC .116.",
      "Remington's 'Long Range' trajectory table is the 100yd-zero table (its 'Average Range' table is a 50yd zero).",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    },
@@ -12200,7 +12200,7 @@
      "Printed trajectory is +3.5 in at 100 yd on a 'Short Range' column, which does not fit a short-range zero (expected about -4 in). Possible sign error on Winchester's page. Shown as printed. The zero distance is not stated.",
      "Sight height of 1.5 in is assumed; the Winchester page does not state it.",
      "Positive 3.5 in at 100 yd is odd for a short-range (50 yd) zero; looks like a sign problem on the page. Report as printed and flag.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "maxPublishedRange": 100,
     "sourceType": "factory"
@@ -12241,7 +12241,7 @@
      "Sold as 'Standard Target Velocity', but Winchester prints 1300 fps at the muzzle, which is supersonic, so it is grouped with standard .22 LR.",
      "Sight height of 1.5 in is assumed; the Winchester page does not state it.",
      "Muzzle 1300 fps is supersonic: product does not belong in a subsonic group.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "maxPublishedRange": 100,
     "sourceType": "factory"
@@ -12273,7 +12273,7 @@
    },
    "note": "Average of the loads shown for this cartridge. Trajectory is always an average of 100 yd-zero values, so it sits in the calculated layer."
   },
-  "deerHuntingNote": "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+  "deerHuntingNote": "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
  },
  ".22 LR Subsonic": {
   "category": "Rimfire",
@@ -12316,7 +12316,7 @@
     "notes": [
      "Factory tables end at 100 yd. Nothing is shown past that.",
      "Published BC .120.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    },
@@ -12366,7 +12366,7 @@
      "Factory tables end at 150 yd. Nothing is shown past that.",
      "Published BC .079.",
      "Remington's 'Long Range' trajectory table is the 100yd-zero table (its 'Average Range' table is a 50yd zero).",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sourceType": "factory"
    }
@@ -12395,7 +12395,7 @@
    },
    "note": "Average of the loads shown for this cartridge. Trajectory is always an average of 100 yd-zero values, so it sits in the calculated layer."
   },
-  "deerHuntingNote": "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+  "deerHuntingNote": "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
  },
  "6.5 Creedmoor +Peak": {
   "category": "Shouldered",
@@ -13621,7 +13621,7 @@
     },
     "notes": [
      "24 in test barrel.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sightHeightBasis": "stated",
     "sourceType": "factory"
@@ -13734,7 +13734,7 @@
      "Published BC G1 .424.",
      "Wind drift is as printed by Federal (10 mph crosswind, stated on the Federal page).",
      "Federal lists a terminal-performance minimum velocity of 1,700 fps; this load is at 1,749 fps at 500 yd.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
     ],
     "sightHeightBasis": "assumed",
     "sourceType": "factory"
@@ -13784,7 +13784,7 @@
    },
    "note": "Average of the loads shown for this cartridge. Trajectory is always an average of 100 yd-zero values, so it sits in the calculated layer."
   },
-  "deerHuntingNote": "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+  "deerHuntingNote": "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
  },
  ".22 Creedmoor": {
   "category": "Shouldered",
@@ -13893,7 +13893,7 @@
      "24 in test barrel.",
      "Hornady's page URL says 90-gr but the page title and table are the 80 gr ELD-X (item 83412). Retailer listings show different 500 yd numbers; Hornady's own table is used.",
      "Hornady's calculator export for 3,285 fps / 80 gr differs slightly from this printed table (about 4 to 17 fps and 2 in at 500 yd). The printed table is used.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt.",
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer.",
      ".22 Creedmoor is a bottleneck .224 cartridge. Hornady rates the 80 gr ELD-X for coyote and medium game."
     ],
     "sightHeightBasis": "stated",
@@ -14003,7 +14003,7 @@
      "24 in test barrel.",
      "Match bullet, not a hunting bullet.",
      "Hornady's Match page prints numbers identical to its ELD-X page. Same weight and velocity, so plausible, but worth confirming in your own browser.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt.",
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer.",
      ".22 Creedmoor is a bottleneck .224 cartridge. Hornady rates the 80 gr ELD-X for coyote and medium game."
     ],
     "sightHeightBasis": "stated",
@@ -14123,7 +14123,7 @@
      "Modeled numbers from Hornady's calculator, not Hornady's printed product-page table. Wind speed for the drift values is not stated in the export.",
      "Which load each export belongs to was identified from bullet weight (energy = weight x velocity squared / 450240), not from the file names.",
      "Hornady's .22 Creedmoor page lists this load at 3,660 fps; the export starts at 3,650 fps.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt.",
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer.",
      ".22 Creedmoor is a bottleneck .224 cartridge. Hornady rates the 80 gr ELD-X for coyote and medium game."
     ],
     "sightHeightBasis": "stated",
@@ -14246,7 +14246,7 @@
      "Which load each export belongs to was identified from bullet weight (energy = weight x velocity squared / 450240), not from the file names.",
      "Hornady's .22 Creedmoor page lists this load at 3,560 fps; the export starts at 3,550 fps.",
      "Varmint/predator bullet, not a deer bullet.",
-     "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt.",
+     "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer.",
      ".22 Creedmoor is a bottleneck .224 cartridge. Hornady rates the 80 gr ELD-X for coyote and medium game."
     ],
     "sightHeightBasis": "stated",
@@ -14299,6 +14299,6 @@
    },
    "note": "Average of the loads shown for this cartridge. Trajectory is always an average of 100 yd-zero values, so it sits in the calculated layer."
   },
-  "deerHuntingNote": "Deer-hunting rule: treat any .22-caliber cartridge as NOT compliant for deer hunting. Regulations vary by state and sometimes by county or zone, so check your specific area before you hunt."
+  "deerHuntingNote": "Not every state allows this caliber for deer hunting. Rules vary by state and sometimes by county or zone, so check what your state says before you use it to hunt deer."
  }
 }

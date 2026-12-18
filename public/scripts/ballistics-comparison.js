@@ -20,7 +20,7 @@ function sourceTag(l) {
   return label.replace(/\s*\([^)]*\)/g, '').replace(/,\s*not\b.*$/i, '').trim() || 'third-party';
 }
 
-const DEER_BADGE = 'Not for deer. Check your area.';
+const DEER_BADGE = 'Deer legality varies. Check your state.';
 
 function escapeHtml(s) {
   return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
