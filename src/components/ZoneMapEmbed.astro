@@ -21,31 +21,18 @@ const states = [
     note: "Ohio's rule is the simplest in the region \u2014 no geographic zones, one caliber window statewide.",
   },
   {
-    key: "michigan-north",
-    tag: "Zoned \u2014 Northern Zone",
-    tagClass: "tag-zoned",
+    key: "michigan",
+    tag: "Statewide",
+    tagClass: "tag-statewide",
     name: "Michigan",
-    zone: "Upper Peninsula + northern Lower Peninsula",
+    zone: "One rule statewide since Sept. 12, 2026",
     specs: [
-      ["Legal rifles", "Any centerfire rifle, including bottleneck cartridges"],
-      ["Restriction type", "None \u2014 traditional open rifle country"],
-      ["Applies to", "U.P. and the northern half of the Lower Peninsula"],
+      ["Legal rifles", "Any legal firearm larger than .22 rimfire, bottleneck cartridges included"],
+      ["Straight-wall requirement", "Removed \u2014 the Limited Firearms Deer Zone was eliminated for 2026"],
+      ["Semi-auto limit", "6 rounds total, chamber + magazine"],
+      ["Popular calibers", ".350 Legend, .450 Bushmaster, .44 Mag still fully legal"],
     ],
-    note: "This is the \u201ceasy\u201d half of Michigan \u2014 the straight-wall rule only kicks in once you cross into the southern Lower Peninsula.",
-  },
-  {
-    key: "michigan-south",
-    tag: "Zoned \u2014 Limited Firearm Zone",
-    tagClass: "tag-zoned",
-    name: "Michigan",
-    zone: "Southern Lower Peninsula (\u201cZone 3\u201d)",
-    specs: [
-      ["Legal rifle calibers", ".35 caliber or larger, straight-wall only"],
-      ["Case length window", "1.16\u2033 minimum \u2013 1.80\u2033 maximum"],
-      ["Bottleneck rifles", "Not legal in this zone"],
-      ["Popular calibers", ".350 Legend, .450 Bushmaster, .44 Mag"],
-    ],
-    note: "Watch this one \u2014 Michigan revised its geographic rifle line for 2026, but the Limited Firearm Zone cartridge rules still apply within it. Confirm current wording in the Michigan Deer Digest before publishing specifics.",
+    note: "Michigan's Natural Resources Commission voted May 13, 2026 to drop the old \u201crifle line.\u201d Bottleneck rifles are now legal throughout the Lower Peninsula, and straight-wall rifles are still a solid pick for farm-country distances.",
   },
   {
     key: "indiana",
@@ -54,12 +41,12 @@ const states = [
     name: "Indiana",
     zone: "One rule applies everywhere in the state",
     specs: [
-      ["Legal rifles", "Any centerfire rifle, 5.56mm (.223\u2033) bullet diameter or larger"],
+      ["Legal rifles", "Any centerfire rifle, .219\u2033 (5.56mm) bullet diameter or larger"],
       ["Straight-wall requirement", "Removed \u2014 no longer required"],
       ["Full metal jacket", "Not legal for deer"],
       ["Ammo carry limit", "10 rounds while hunting deer"],
     ],
-    note: "Heads up: Indiana expanded past straight-wall-only in 2025. It now allows most centerfire rifles, so it no longer fits the \u201cSWC-restricted\u201d framing the way Ohio, Michigan, and Iowa do.",
+    note: "Indiana changed its rifle rules in 2025 (Senate Enrolled Act 280). Like Michigan, it no longer limits deer rifles to straight-wall cartridges, and the same rule applies on public and private land.",
   },
   {
     key: "iowa",
@@ -84,10 +71,10 @@ const states = [
     {!compact && (
       <>
         <p class="eyebrow">CornfedBucks &middot; Regulation Reference</p>
-        <h2>Straight-Wall Cartridge Zones</h2>
+        <h2>Straight-Wall Cartridge &amp; Deer Rifle Rules by State</h2>
       </>
     )}
-    <p class="sub">Tap a state to see current firearm rules for deer season. Rules vary by state — some restrict by geography, some by calendar week. Always confirm with your state DNR before you hunt.</p>
+    <p class="sub">Tap a state to see current firearm rules for deer season. Rules vary by state — some restrict by cartridge, some by calendar week. Always confirm with your state DNR before you hunt.</p>
 
     <div class="layout">
       <div class="map-card">
@@ -100,19 +87,16 @@ const states = [
           <text x="105" y="318" class="zone-sub">statewide / by season</text>
 
           <!-- MICHIGAN UPPER PENINSULA -->
-          <polygon id="mi-up" class="state" data-state="michigan-north" fill="#4F7A5B"
+          <polygon id="mi-up" class="state" data-state="michigan" fill="#4F7A5B"
             points="330,40 480,55 500,95 460,120 360,110 320,80"/>
           <!-- MICHIGAN NORTHERN LOWER PENINSULA -->
-          <polygon id="mi-north" class="state" data-state="michigan-north" fill="#4F7A5B"
+          <polygon id="mi-north" class="state" data-state="michigan" fill="#4F7A5B"
             points="400,130 540,120 555,220 520,235 415,230 395,180"/>
-          <!-- MICHIGAN SOUTHERN LOWER PENINSULA (Limited Firearm Zone) -->
-          <polygon id="mi-south" class="state" data-state="michigan-south" fill="#C9A25E"
+          <!-- MICHIGAN SOUTHERN LOWER PENINSULA (former Limited Firearms Deer Zone, eliminated for 2026) -->
+          <polygon id="mi-south" class="state" data-state="michigan" fill="#4F7A5B"
             points="415,235 520,238 545,320 470,345 400,320 390,270"/>
-          <line class="zone-divider" x1="392" y1="232" x2="540" y2="236"/>
           <text x="435" y="180" class="state-label">Michigan</text>
-          <text x="415" y="196" class="zone-sub">north: any centerfire</text>
-          <text x="425" y="295" class="state-label" fill="#12160F">L.F.Z.</text>
-          <text x="405" y="311" class="zone-sub">straight-wall only</text>
+          <text x="425" y="196" class="zone-sub">statewide</text>
 
           <!-- INDIANA -->
           <polygon id="indiana" class="state" data-state="indiana" fill="#4F7A5B"
@@ -130,7 +114,6 @@ const states = [
 
         <div class="legend">
           <span><i class="swatch" style="background:#4F7A5B"></i>Statewide straight-wall / rifle rule</span>
-          <span><i class="swatch" style="background:#C9A25E"></i>Zoned (differs by region)</span>
           <span><i class="swatch" style="background:#6E86C7"></i>Restricted by season, not geography</span>
         </div>
       </div>
@@ -151,7 +134,7 @@ const states = [
     </div>
 
     {!compact && (
-      <p class="footer-note"><span class="dot">&#9679;</span> Regulations shown reflect rules as of the 2026 season and are summarized for content-planning purposes — they are not a legal reference. Michigan's Limited Firearm Zone rules are under legislative review for 2026; Indiana expanded past straight-wall-only in 2025. Verify current-year rules with each state's DNR before hunting.</p>
+      <p class="footer-note"><span class="dot">&#9679;</span> Regulations shown reflect rules as of the 2026 season and are summarized for content-planning purposes — they are not a legal reference. Indiana (2025) and Michigan (2026) no longer limit deer rifles to straight-wall cartridges; Ohio still does. Verify current-year rules with each state's DNR before hunting.</p>
     )}
 
     {compact && (
